@@ -2,7 +2,7 @@
 
 Danilo Fuentes · NJIT · Solo project
 
-Campus recommendations, a major discussion board, saved tips and academic calculators. No Canvas connection. [Live site](https://everything-students-njit.vercel.app/) · [Repository](https://github.com/0danilo/EverythingStudents-NJIT)
+Campus recommendations, a major discussion board, saved tips and academic calculators. [Live site](https://everything-students-njit.vercel.app/) · [Repository](https://github.com/0danilo/EverythingStudents-NJIT)
 
 ## Run in VS Code
 Open this folder. With Node.js 22 or newer, run these commands in the integrated terminal.
