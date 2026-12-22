@@ -12,3 +12,8 @@ jobs:
           node-version: 22
       - run: npm install --ignore-scripts
       - run: npm test
+      - name: Check live website and Express routes
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          PRODUCTION_URL: https://everything-students-njit.vercel.app
+        run: node --test checks/production.js
