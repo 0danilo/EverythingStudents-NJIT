@@ -130,6 +130,8 @@ function list(){
     if(route==='Saved') return saved.includes(p.id)
     return route==='Home'||p.category===route
   }).filter(p=>(p.title+' '+p.note+' '+p.category).toLowerCase().includes(query))
+  // Keep illustrative prices out of comparisons once real tips arrive.
+  if(priced(route) && rows.some(p=>!p.sample)) rows=rows.filter(p=>!p.sample)
   if($('#sort')?.value==='Top rated') rows.sort((a,b)=>b.rating-a.rating)
   if($('#sort')?.value==='Lowest price') rows.sort((a,b)=>a.price-b.price)
   if(route==='Home'&&!query) rows=rows.slice(0,6)
@@ -209,4 +211,4 @@ $('#page').onclick=e=>{
 }
 window.onhashchange=render
 render()
-if(!profile&&!get('visited',false)){setup();save('visited',true)}
+if(!profile) setup()

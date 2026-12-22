@@ -17,7 +17,7 @@ Deployment URL, date, commit and device pending. Record actual results after tes
 | 11 | Malformed input | Send invalid JSON and a 5 KB JSON note to POST /api/posts via an API client. | 400 then 413. | Pending |
 | 12 | Ratings | Send rating 0, 6 and 2.5 via API client. | 400 each time. | Pending |
 | 13 | Search | Search Quiet, a nonsense string, then clear. | Matching card, empty state, full feed. | Pending |
-| 14 | Sort | Select lowest price on Gas, then top rated. | 3.19 example before 3.29, then highest stars first. | Pending |
+| 14 | Sort | Add two real test entries at 3.19 (3 stars) and 3.29 (4 stars) in a test browser. Select lowest price on Gas, then top rated. | 3.19 before 3.29, then highest stars first. Examples hidden. | Pending |
 | 15 | Saved | Star a study tip. Refresh Saved. Unstar it. | Persists until removed. | Pending |
 | 16 | Theme | Toggle twice with reload between toggles. | Theme restored each time. | Pending |
 | 17 | Grades | Use 80,85,25 then 80,85,0. | 100% needed then positive-weight warning. | Pending |
@@ -30,3 +30,6 @@ Deployment URL, date, commit and device pending. Record actual results after tes
 
 ## Separate local checks
 Chrome file preview showed all six profile fields, dashboard and example cards. Final grade calculation with 80, 85 and 25 returned 100.00% needed. These are not deployed checks.
+
+## Automated checks
+GitHub Actions passed the Node test suite for commit 97f6497, including GET and POST, invalid fields, malformed JSON and oversized bodies. The job flagged older action runtimes. These tests do not exercise a production database.
