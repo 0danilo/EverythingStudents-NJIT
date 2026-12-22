@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 275">
+<defs>
+<pattern id="tiles" width="21" height="23" patternUnits="userSpaceOnUse"><rect x="4" y="4" width="11" height="14" fill="#29314e"/></pattern>
+<pattern id="bars" width="13" height="22" patternUnits="userSpaceOnUse"><rect width="7" height="22" fill="#263150"/></pattern>
+<g id="tree" stroke="#18223b" stroke-width="3"><ellipse cy="-38" rx="20" ry="40" fill="#b4d8ba"/><path d="M0 0v-58m0 40 12-18M0-32l-11-12" fill="none"/></g>
+</defs>
+<circle cx="320" cy="175" r="158" fill="#ffbd86"/>
+<g fill="none" stroke="#fff4de" stroke-width="3" stroke-linecap="round"><path d="M55 87h121m-98-10h44m283-10h96M236 33h54"/></g>
+<path d="M60 263V173h41v-46h43v59h46V91h25V67h26v69h151V87h46v30h49v48h33v100" fill="#c33d43"/>
+<g stroke="#18223b" stroke-width="3" stroke-linejoin="round">
+<path d="M145 254V123l70-33 153 37v132" fill="#ffc9ab"/>
+<path d="M145 254V123l70-33v166" fill="#db5650"/>
+<path d="M225 122l137 32v72l-137-17z" fill="url(#tiles)"/>
+<path d="M153 135l54-25v97l-54 10z" fill="url(#bars)"/>
+<path d="M295 247V92l40-20 94 21v160" fill="#ffded0"/>
+<path d="M295 247V92l40-20v180" fill="#d54c48"/>
+<path d="M346 139l72 12v96l-72-4z" fill="url(#bars)"/>
+<path d="M104 268v-60l97-34 169 29v65" fill="#fff0d2"/>
+<path d="M104 268v-60l97-34v94" fill="#f3755d"/>
+<path d="M214 206l145 19v41H214zM116 225l73-22v63h-73z" fill="url(#bars)"/>
+<path d="M42 267h470" fill="none"/>
+</g>
+<text x="345" y="119" font-family="Arial" font-weight="900" font-size="26" fill="#202940" transform="rotate(10 345 119)">NJIT</text>
+<use href="#tree" x="84" y="265"/><use href="#tree" x="430" y="265"/><use href="#tree" transform="translate(466 265) scale(.72)"/>
+<path d="M124 47l72-30-29 47-11-19z" fill="white" stroke="#202940" stroke-width="2"/><path d="M156 45l40-28" stroke="#202940" stroke-width="2"/>
+</svg>
